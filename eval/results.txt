@@ -1,0 +1,25 @@
+ 1 PASS answerable   answered GD Goenka University p.49    What is the minimum attendance needed to appear in end semester exams at GD Goenka University?
+ 2 FAIL answerable   refused  -                            What GPA puts a student in good standing at Oakton?
+ 3 PASS answerable   answered Oakton College p.31          Does Oakton have a college-wide class attendance requirement?
+ 4 PASS answerable   answered University of Evansville p.10 What happens to refunds if a student drops below full-time after the first four weeks of the semester?
+ 5 FAIL answerable   refused  -                            How does Oakton define plagiarism?
+ 6 PASS answerable   answered Oakton College p.39          Can a student appeal a severe academic sanction for academic dishonesty?
+ 7 FAIL answerable   refused  -                            Where does the process of dropping a class begin at Evansville?
+ 8 PASS answerable   answered University of Evansville p.5 How many hours per semester make a student full-time at Evansville?
+ 9 PASS answerable   answered University of Evansville p.19 What is the maximum number of attempted credit hours allowed for a 120-credit degree under satisfactory academic progress?
+10 PASS answerable   answered University of Evansville p.15 How many credit hours must full-time students earn for each 30 semester hours enrolled?
+11 PASS answerable   answered University of Evansville p.9 What refund does military tuition assistance get in the second and third week of classes?
+12 FAIL answerable   answered GD Goenka University p.111   Can students carry a mobile phone into the examination hall at GD Goenka?
+13 FAIL answerable   refused  -                            What do you need to show to get books issued from the GD Goenka library?
+14 FAIL answerable   answered Oakton College p.18          Does Oakton use software to check whether student work is original?
+15 FAIL answerable   answered GD Goenka University p.70    What grade does the Outstanding letter grade carry at GD Goenka?
+16 PASS unanswerable refused  -                            What is the price of a vegetarian thali in the campus cafeteria?
+17 PASS unanswerable refused  -                            Which team won the inter-college football championship last year?
+18 PASS unanswerable refused  -                            What stipend does the Google campus placement internship pay?
+19 PASS unanswerable refused  -                            How do I reset my hostel Wi-Fi password?
+20 PASS unanswerable refused  -                            What are the student visa requirements for studying in Australia?
+
+Answerable: 8/15 correct answer with the right page cited
+Answerable, right passage within the 3 cited pages: 10/15
+Unanswerable: 5/5 correctly refused
+Overall: 13/20

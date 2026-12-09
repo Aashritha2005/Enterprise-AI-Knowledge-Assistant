@@ -1,0 +1,22 @@
+[
+ {"q": "What is the minimum attendance needed to appear in end semester exams at GD Goenka University?", "doc": "gdgu", "phrase": "minimum of 75% of the classes"},
+ {"q": "What GPA puts a student in good standing at Oakton?", "doc": "oakton", "phrase": "minimum GPA of 2.0"},
+ {"q": "Does Oakton have a college-wide class attendance requirement?", "doc": "oakton", "phrase": "does not set College-wide"},
+ {"q": "What happens to refunds if a student drops below full-time after the first four weeks of the semester?", "doc": "evansville", "phrase": "no refund of charges"},
+ {"q": "How does Oakton define plagiarism?", "doc": "oakton", "phrase": "Presenting the work of another"},
+ {"q": "Can a student appeal a severe academic sanction for academic dishonesty?", "doc": "oakton", "phrase": "grade appeal procedure"},
+ {"q": "Where does the process of dropping a class begin at Evansville?", "doc": "evansville", "phrase": "Dropping a class starts with the Academic"},
+ {"q": "How many hours per semester make a student full-time at Evansville?", "doc": "evansville", "phrase": "12 or more hours"},
+ {"q": "What is the maximum number of attempted credit hours allowed for a 120-credit degree under satisfactory academic progress?", "doc": "evansville", "phrase": "150% of the scheduled"},
+ {"q": "How many credit hours must full-time students earn for each 30 semester hours enrolled?", "doc": "evansville", "phrase": "24 hours of credit for each 30"},
+ {"q": "What refund does military tuition assistance get in the second and third week of classes?", "doc": "evansville", "phrase": "Second and third week"},
+ {"q": "Can students carry a mobile phone into the examination hall at GD Goenka?", "doc": "gdgu", "phrase": "not permitted to carry mobile"},
+ {"q": "What do you need to show to get books issued from the GD Goenka library?", "doc": "gdgu", "phrase": "Books are issued only on presenting"},
+ {"q": "Does Oakton use software to check whether student work is original?", "doc": "oakton", "phrase": "Turnitin"},
+ {"q": "What grade does the Outstanding letter grade carry at GD Goenka?", "doc": "gdgu", "phrase": "Outstanding"},
+ {"q": "What is the price of a vegetarian thali in the campus cafeteria?", "doc": null, "phrase": null},
+ {"q": "Which team won the inter-college football championship last year?", "doc": null, "phrase": null},
+ {"q": "What stipend does the Google campus placement internship pay?", "doc": null, "phrase": null},
+ {"q": "How do I reset my hostel Wi-Fi password?", "doc": null, "phrase": null},
+ {"q": "What are the student visa requirements for studying in Australia?", "doc": null, "phrase": null}
+]
